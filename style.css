@@ -1,0 +1,100 @@
+body {
+    background: #f2f4fa;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 40px 0;
+}
+
+.card {
+    width: 90%;
+    max-width: 700px;
+    background: #fff;
+    margin: auto;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.tag {
+    float: right;
+    background: #ff6d7b;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+h1 {
+    margin-top: 10px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.meta {
+    display: flex;
+    gap: 20px;
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+    border-bottom:solid 1px #eee;
+}
+
+h2 {
+    color: #333;
+    margin-top: 35px;
+    padding-left: 10px;
+    border-left: 4px solid #ff6d7b;
+}
+
+.ingredients li {
+    list-style: none;
+    margin: 8px 0;
+    padding-left: 25px;
+    position: relative;
+}
+
+.ingredients li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #ff6d7b;
+    font-weight: bold;
+}
+
+.instructions {
+    margin-left: 20px;
+    line-height: 1.7;
+}
+
+.highlight {
+    background: #fff3c4;
+    padding: 3px 6px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.tip {
+    margin-top: 25px;
+    background: #e3f2fd;
+    padding: 15px;
+    border-left: 5px solid #64b5f6;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .card {
+        padding: 25px;
+    }
+
+    .tag {
+        float: none;
+        display: inline-block;
+        margin-bottom: 10px;
+    }
+
+    .meta {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
